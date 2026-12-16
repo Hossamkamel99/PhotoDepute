@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Photo Dedupe</string>
+    <key>CFBundleDisplayName</key>
+    <string>Photo Dedupe</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.example.PhotoDedupe</string>
+    <key>CFBundleExecutable</key>
+    <string>PhotoDedupe</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.2</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.photography</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Photo Dedupe reads the photo folders you choose in order to find duplicates.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Photo Dedupe reads the photo folders you choose in order to find duplicates.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Photo Dedupe reads the photo folders you choose in order to find duplicates.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>Photo Dedupe reads the photo folders you choose in order to find duplicates.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>Photo Dedupe reads the photo folders you choose in order to find duplicates.</string>
+</dict>
+</plist>

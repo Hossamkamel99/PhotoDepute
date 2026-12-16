@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- App Sandbox: the app can only touch folders the user picks in the open panel. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- Read AND write (needed to move duplicates to the Trash) in user-selected folders. -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    <!-- Lets "Scan Again" re-open previously chosen folders via security-scoped bookmarks. -->
+    <key>com.apple.security.files.bookmarks.app-scope</key>
+    <true/>
+</dict>
+</plist>
