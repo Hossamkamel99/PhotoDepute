@@ -1,0 +1,50 @@
+
+=== single folder ===
+12 images analysed, 4 group(s), 1 unreadable
+ group 1:
+   single/city.tiff                     1280x960    2467 KB  reference          100.0%
+   single/city_small.bmp                640x480     900 KB  visually identical  99.2%
+ group 2:
+   single/vacation/IMG_0001.png         1280x960    1506 KB  reference          100.0%
+   single/beach copy.jpg                1280x960     303 KB  visually identical  99.9%
+   single/beach.jpg                     1280x960     303 KB  visually identical  99.9%
+   single/vacation/beach_small.jpg      640x480      17 KB  visually identical  99.9%
+ group 3:
+   single/mountain.jpg                  1280x960     256 KB  reference          100.0%
+   single/mountain_edit.jpg             1280x960     256 KB  similar             91.4%
+ group 4:
+   single/forest.webp                   1280x960     239 KB  reference          100.0%
+   single/forest_export.jpg             1280x960      31 KB  visually identical  99.9%
+ unreadable: corrupt.jpg (OSError)
+
+Distances between DIFFERENT photographs (should be far apart):
+   beach.jpg      vs mountain.jpg   pHash=34 dHash=35 avg=34.5 pixelDiff= 33.7
+   beach.jpg      vs lake.jpg       pHash=32 dHash=24 avg=28.0 pixelDiff= 35.9
+   lake.jpg       vs desert.png     pHash=36 dHash=32 avg=34.0 pixelDiff= 49.0
+   city.tiff      vs forest.webp    pHash=34 dHash=27 avg=30.5 pixelDiff= 47.9
+
+Distances for SAME photograph (variants vs. original):
+   beach.jpg      vs IMG_0001.png       pHash= 0 dHash= 0 avg= 0.0 pixelDiff=  0.0
+   beach.jpg      vs beach_small.jpg    pHash= 0 dHash= 0 avg= 0.0 pixelDiff=  0.2
+   city.tiff      vs city_small.bmp     pHash= 0 dHash= 1 avg= 0.5 pixelDiff=  0.2
+   forest.webp    vs forest_export.jpg  pHash= 0 dHash= 0 avg= 0.0 pixelDiff=  0.2
+   mountain.jpg   vs mountain_edit.jpg  pHash= 6 dHash= 5 avg= 5.5 pixelDiff= 12.6
+
+=== two folders (A vs B) ===
+8 images analysed, 3 group(s), 0 unreadable
+ group 1:
+   folderB/market.tiff                  1280x960    2229 KB  reference          100.0%
+   folderA/market.jpg                   1280x960     303 KB  visually identical  99.9%
+ group 2:
+   folderA/harbor.png                   1280x960    1595 KB  reference          100.0%
+   folderB/harbor_backup.png            1280x960    1595 KB  exact duplicate    100.0%
+ group 3:
+   folderA/sunrise.jpg                  1280x960     302 KB  reference          100.0%
+   folderB/morning_view.jpg             800x600      39 KB  visually identical  99.9%
+
+Sensitivity: groups found in single folder at different minimum similarity
+   >= 98% -> 3 group(s), sizes [2, 4, 2]
+   >= 95% -> 3 group(s), sizes [2, 4, 2]
+   >= 90% -> 4 group(s), sizes [2, 4, 2, 2]
+   >= 85% -> 4 group(s), sizes [2, 4, 2, 2]
+   >= 80% -> 4 group(s), sizes [2, 4, 2, 2]

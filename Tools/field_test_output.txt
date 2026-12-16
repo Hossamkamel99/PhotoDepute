@@ -1,0 +1,47 @@
+Photo Dedupe 1.2 rules replayed on the 18 photos of the 1.1 field-test report
+
+=== slider 98%  ->  4 group(s)
+     ['5713', '5714', 'E5713', 'E5714']
+     ['9516', 'E9516']
+     ['9517', '9518', 'E9517', 'E9518']
+     ['9677', '9703', 'UUID', 'nwdn']
+     photos with no relative that got grouped anyway: NONE
+=== slider 90%  ->  4 group(s)
+     ['5713', '5714', 'E5713', 'E5714']
+     ['9516', 'E9516']
+     ['9517', '9518', 'E9517', 'E9518']
+     ['9677', '9703', 'UUID', 'nwdn']
+     photos with no relative that got grouped anyway: NONE
+=== slider 85%  ->  4 group(s)
+     ['5713', '5714', 'E5713', 'E5714']
+     ['9516', 'E9516']
+     ['9517', '9518', 'E9517', 'E9518']
+     ['9677', '9703', 'UUID', 'nwdn']
+     photos with no relative that got grouped anyway: NONE
+=== slider 75%  ->  3 group(s)
+     ['5713', '5714', 'E5713', 'E5714']
+     ['9516', '9517', '9518', 'E9516', 'E9517', 'E9518']
+     ['9677', '9703', 'UUID', 'nwdn']
+     photos with no relative that got grouped anyway: NONE
+
+Links at slider 90%:
+     5713 ~ 5714   edited                 residual 0.13   name: -
+     5713 ~ E5713  edited                 residual 0.11   name: IMG_E5713.HEIC is the edited version of IMG_5713.HEIC
+     5714 ~ E5714  edited                 residual 0.09   name: IMG_E5714.HEIC is the edited version of IMG_5714.HEIC
+     9518 ~ 9517   edited                 residual 0.16   name: -
+     9677 ~ 9703   edited                 residual 0.23   name: -
+     9677 ~ UUID   edited                 residual 0.30   name: -
+     9703 ~ nwdn   similar                residual 0.50   name: -
+    E5713 ~ E5714  edited                 residual 0.23   name: -
+    E9516 ~ 9516   edited                 residual 0.15   name: IMG_E9516.HEIC is the edited version of IMG_9516.HEIC
+    E9517 ~ 9517   edited                 residual 0.20   name: IMG_E9517.HEIC is the edited version of IMG_9517.HEIC
+    E9518 ~ 9518   edited                 residual 0.22   name: IMG_E9518.HEIC is the edited version of IMG_9518.HEIC
+    E9518 ~ E9517  edited                 residual 0.13   name: -
+     UUID ~ 9703   edited                 residual 0.20   name: -
+     UUID ~ nwdn   edited                 residual 0.27   name: -
+
+With 'group look-alike neighbouring shots' switched OFF (slider irrelevant):
+     ['5713', '5714', 'E5713', 'E5714']
+     ['9516', 'E9516']
+     ['9517', '9518', 'E9517', 'E9518']
+     ['9677', '9703', 'UUID', 'nwdn']

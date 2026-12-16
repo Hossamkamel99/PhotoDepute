@@ -1,0 +1,21 @@
+variant               p   d   avg  pixMAD maxCell  aspectΔ  chroma   class@85%
+jpeg q10              0   0   0.0     1.1       4    0.000     2.0   visually identical
+jpeg q30              0   2   1.0     0.2       1    0.000     0.9   visually identical
+resize 25%            0   1   0.5     0.1       1    0.000     0.0   visually identical
+resize 8%             0   0   0.0     0.2       2    0.006     0.0   visually identical
+brightness +5%        0   0   0.0     6.4      10    0.000     1.8   visually identical
+brightness +12%       0   1   0.5    15.9      24    0.000     3.9   similar
+contrast +15%         0   1   0.5     3.0      10    0.000     5.0   visually identical
+grayscale             0   1   0.5     0.2       1    0.000    37.2   similar
+object 3% width       0   0   0.0     0.0       4    0.000     0.1   visually identical
+object 6% width       0   1   0.5     0.1      22    0.000     0.3   similar
+object 12% width      2   1   1.5     0.5      32    0.000     1.2   similar
+watermark corner      8   0   4.0     1.7      80    0.000     0.3   similar
+shift 1%              2   3   2.5     5.8      39    0.000     3.2   similar
+shift 2%              6   6   6.0    11.5      75    0.000     6.3   similar
+shift 4%             16  19  17.5    21.8     121    0.000    12.1   None
+crop 2%               4   3   3.5     4.0      45    0.014     5.0   similar
+crop 5%              14  13  13.5     9.4      73    0.037    12.4   None
+rotate 90            28  31  29.5    24.6      82    0.778    49.4   None
+mirror               32  31  31.5    27.8      70    0.000    48.0   None
+DIFFERENT photo      34  36  35.0    33.7     104    0.000    62.3   None
